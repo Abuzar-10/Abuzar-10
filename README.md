@@ -18,7 +18,7 @@
 ---
 
 ## 🌐 Connect With Me
-- 
+- https://www.linkedin.com/in/abuzar-shaikh-691bbb3ab/
 - Email: abushk52@gmail.com
 
 ---
